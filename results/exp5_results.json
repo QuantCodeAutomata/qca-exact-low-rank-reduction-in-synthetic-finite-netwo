@@ -1,0 +1,64 @@
+{
+  "experiment": "exp5_structure_preserving",
+  "parameters": {
+    "M": 2000,
+    "r": 0.0,
+    "mu": -0.06,
+    "T": 2.0,
+    "dt": 0.002,
+    "B_matrix": [
+      [
+        0.38,
+        0.24
+      ],
+      [
+        0.31,
+        0.36
+      ]
+    ],
+    "M_modes_list": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ]
+  },
+  "results": [
+    {
+      "M_modes": 1,
+      "kernel_linf": 0.07816234456025395,
+      "state_L1": 0.00626028446055037,
+      "h_error": 0.003500000000000003,
+      "terminal_thresh": 0.223
+    },
+    {
+      "M_modes": 2,
+      "kernel_linf": 0.040417734694170315,
+      "state_L1": 0.0027367175212509175,
+      "h_error": 0.0030000000000000027,
+      "terminal_thresh": 0.2225
+    },
+    {
+      "M_modes": 4,
+      "kernel_linf": 0.00712821233396399,
+      "state_L1": 0.00021112322077776067,
+      "h_error": 0.0005000000000000004,
+      "terminal_thresh": 0.2195
+    },
+    {
+      "M_modes": 8,
+      "kernel_linf": 5.419639619319572e-05,
+      "state_L1": 8.673119957698303e-07,
+      "h_error": 0.0005000000000000004,
+      "terminal_thresh": 0.2195
+    },
+    {
+      "M_modes": 16,
+      "kernel_linf": 5.757172516496212e-11,
+      "state_L1": 6.147861594807402e-13,
+      "h_error": 0.0,
+      "terminal_thresh": 0.2195
+    }
+  ]
+}

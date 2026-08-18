@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+*.DS_Store
+.env
+.venv
+venv/
+env/
+# Raw EBA data files (do not commit licensed data)
+data/*.xlsx
+data/*.csv
+data/*.parquet
+data/*.json
+# Jupyter checkpoints
+.ipynb_checkpoints/
+# MLflow artifacts
+mlruns/

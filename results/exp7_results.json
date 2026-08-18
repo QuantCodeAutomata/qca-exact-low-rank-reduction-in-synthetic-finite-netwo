@@ -1,0 +1,92 @@
+{
+  "experiment": "exp7_eba_six_bank",
+  "parameters": {
+    "N": 6,
+    "K": 4,
+    "c_E": 0.3,
+    "lambda_E": 0.075,
+    "eps": 0.05,
+    "mu": 0.0,
+    "r": 0.0,
+    "T": 3.0,
+    "dt": 0.001,
+    "x_star": 0.4,
+    "eta": [
+      0.35,
+      0.15,
+      0.45,
+      0.05
+    ]
+  },
+  "baseline": {
+    "x0": [
+      0.10156250000000006,
+      0.20454545454545456,
+      -0.017415730337078605,
+      0.2182926829268293,
+      0.22868852459016398,
+      -0.013188405797101455
+    ],
+    "discrepancy_direct_reduced": 3.469446951953614e-17,
+    "terminal_distress": 0.24516412720364014,
+    "terminal_threshold_fraction": 0.3333333333333333
+  },
+  "alternative_denominator": {
+    "terminal_distress": 0.24516412720364014,
+    "terminal_threshold_fraction": 0.3333333333333333
+  },
+  "sensitivity": [
+    {
+      "multiplier": 0.5,
+      "lambda_E": 0.0375,
+      "terminal_distress": 0.15832298593723546,
+      "terminal_threshold_fraction": 0.3333333333333333,
+      "n_below_threshold": 2
+    },
+    {
+      "multiplier": 1.0,
+      "lambda_E": 0.075,
+      "terminal_distress": 0.24516412720364014,
+      "terminal_threshold_fraction": 0.3333333333333333,
+      "n_below_threshold": 2
+    },
+    {
+      "multiplier": 2.0,
+      "lambda_E": 0.15,
+      "terminal_distress": 0.3333333333333333,
+      "terminal_threshold_fraction": 0.3333333333333333,
+      "n_below_threshold": 2
+    }
+  ],
+  "svd": [
+    {
+      "rank": 1,
+      "frobenius_relative_error": 0.5870421961050138,
+      "terminal_distress": 0.14435154761208613,
+      "terminal_threshold_fraction": 0.3333333333333333,
+      "n_negative_entries": 0
+    },
+    {
+      "rank": 2,
+      "frobenius_relative_error": 0.25190329554854907,
+      "terminal_distress": 0.24501278065456353,
+      "terminal_threshold_fraction": 0.3333333333333333,
+      "n_negative_entries": 0
+    },
+    {
+      "rank": 3,
+      "frobenius_relative_error": 0.15075041791776025,
+      "terminal_distress": 0.2451663362341043,
+      "terminal_threshold_fraction": 0.3333333333333333,
+      "n_negative_entries": 0
+    }
+  ],
+  "singular_values": [
+    0.1154308368211307,
+    0.07560561682757284,
+    0.028775954878715832,
+    0.021494794287985897,
+    7.625685439686035e-18,
+    1.5891325410520043e-18
+  ]
+}

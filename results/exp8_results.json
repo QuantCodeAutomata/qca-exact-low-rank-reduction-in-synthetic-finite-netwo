@@ -1,0 +1,169 @@
+{
+  "experiment": "exp8_eba_full_sample",
+  "parameters": {
+    "N": 116,
+    "K": 38,
+    "lambda_E": 0.075,
+    "eps": 0.05,
+    "mu": 0.0,
+    "T": 3.0,
+    "dt": 0.001,
+    "x_star": 0.4,
+    "eta_main": [
+      0.35,
+      0.15,
+      0.45,
+      0.05
+    ]
+  },
+  "baseline": {
+    "n_initially_below_threshold": 2,
+    "n_initially_in_band": 7,
+    "terminal_distress_direct": 0.007551705390891964,
+    "terminal_distress_reduced": 0.007551705390891962,
+    "terminal_threshold_fraction": 0.017241379310344827,
+    "n_below_terminal": 2,
+    "n_in_band_terminal": 7,
+    "discrepancy_direct_reduced": 5.551115123125783e-17
+  },
+  "k39_robustness": {
+    "terminal_distress": 0.006749690317150037,
+    "terminal_threshold_fraction": 0.008620689655172414,
+    "abs_delta_distress_vs_k38": 0.0008020150737419272
+  },
+  "svd": {
+    "n_modes_90pct_energy": 4,
+    "n_modes_99pct_energy": 12,
+    "top5_singular_values": [
+      0.32175213218376036,
+      0.2017315819703129,
+      0.16004346352179136,
+      0.11343440363831737,
+      0.05247186564773587
+    ],
+    "approximants": [
+      {
+        "rank": 1,
+        "frobenius_relative_error": 0.6799868663382892,
+        "path_max_abs_error": 0.0006401840557809721,
+        "terminal_distress": 0.0073450171292182105,
+        "terminal_threshold_fraction": 0.017241379310344827,
+        "n_negative_entries": 0
+      },
+      {
+        "rank": 2,
+        "frobenius_relative_error": 0.5010425564046057,
+        "path_max_abs_error": 0.00018009038395810917,
+        "terminal_distress": 0.007504838280882517,
+        "terminal_threshold_fraction": 0.017241379310344827,
+        "n_negative_entries": 82
+      },
+      {
+        "rank": 4,
+        "frobenius_relative_error": 0.22628441224969637,
+        "path_max_abs_error": 0.00010237587184208641,
+        "terminal_distress": 0.007541547566282356,
+        "terminal_threshold_fraction": 0.017241379310344827,
+        "n_negative_entries": 32
+      },
+      {
+        "rank": 8,
+        "frobenius_relative_error": 0.13899165114705098,
+        "path_max_abs_error": 4.775585233968149e-05,
+        "terminal_distress": 0.007548763476008912,
+        "terminal_threshold_fraction": 0.017241379310344827,
+        "n_negative_entries": 129
+      },
+      {
+        "rank": 12,
+        "frobenius_relative_error": 0.09778860431257086,
+        "path_max_abs_error": 2.2791651981796113e-05,
+        "terminal_distress": 0.007550297625255591,
+        "terminal_threshold_fraction": 0.017241379310344827,
+        "n_negative_entries": 97
+      },
+      {
+        "rank": 16,
+        "frobenius_relative_error": 0.0674522976248353,
+        "path_max_abs_error": 2.2297726109454796e-05,
+        "terminal_distress": 0.007550215371729943,
+        "terminal_threshold_fraction": 0.017241379310344827,
+        "n_negative_entries": 56
+      },
+      {
+        "rank": 24,
+        "frobenius_relative_error": 0.031406104917721375,
+        "path_max_abs_error": 7.658851408604006e-06,
+        "terminal_distress": 0.007551442166404746,
+        "terminal_threshold_fraction": 0.017241379310344827,
+        "n_negative_entries": 19
+      }
+    ]
+  },
+  "italian_rescaling": [
+    {
+      "delta": -0.2,
+      "terminal_distress": 0.006834560035988708,
+      "terminal_threshold_fraction": 0.008620689655172414,
+      "envelope_max_delta_XT": 0.023776040357208317
+    },
+    {
+      "delta": -0.1,
+      "terminal_distress": 0.007047379060074902,
+      "terminal_threshold_fraction": 0.008620689655172414,
+      "envelope_max_delta_XT": 0.011313447735172427
+    },
+    {
+      "delta": 0.0,
+      "terminal_distress": 0.007551705390891964,
+      "terminal_threshold_fraction": 0.017241379310344827,
+      "envelope_max_delta_XT": 0.0
+    },
+    {
+      "delta": 0.1,
+      "terminal_distress": 0.00839495917895266,
+      "terminal_threshold_fraction": 0.017241379310344827,
+      "envelope_max_delta_XT": 0.010362664740745375
+    },
+    {
+      "delta": 0.2,
+      "terminal_distress": 0.009111250561168696,
+      "terminal_threshold_fraction": 0.017241379310344827,
+      "envelope_max_delta_XT": 0.01987920952819905
+    }
+  ],
+  "resampling": {
+    "N_vals": [
+      8,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512
+    ],
+    "w1_means": [
+      0.03846281944438131,
+      0.029997100147943608,
+      0.016850495532203566,
+      0.015450712658041803,
+      0.010912033942440153,
+      0.006269906675620537,
+      0.004329770558179234
+    ],
+    "w1_stds": [
+      0.014724540760468578,
+      0.01131204492840421,
+      0.005070868783197989,
+      0.0044379118039287995,
+      0.003863348002604721,
+      0.0021058977449729907,
+      0.0011486029631792556
+    ],
+    "loglog_slope": -0.5213139796878847,
+    "loglog_intercept": -2.124818503640478,
+    "n_reps": 20,
+    "dt_resample": 0.005,
+    "note": "Coarser dt=5e-3 used for computational feasibility (reduced from dt=1e-3)."
+  }
+}
